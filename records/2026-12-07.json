@@ -1,0 +1,183 @@
+{
+  "schema": "macro-notes-public/1",
+  "notice": "개인이 매주 정리한 매크로 기록의 공개본입니다. 투자 판단이나 권유가 아닙니다.",
+  "week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "generated_at": "2026-12-07T04:03:52+00:00",
+  "conclusion": "【금주 결론】 듀레이션 Neutral (+0.00) · 커브 Neutral (+0.00)\n*美 보먼 감독 부의장 12/1 하원 증언: 스트레스 테스트 개정 확정·감독 기능 재편 착수, 금리 경로 언급 없음\n*韓 이번 주 수집된 국내 뉴스 없음\n*주요 이벤트 점검: 美 FOMC 12/8~9(점도표 회의)\n*투자 아이디어: 듀레이션·커브 중립 유지, FOMC 결과·점도표 확인 후 재점검",
+  "state": {
+    "rows": [
+      {
+        "label": "펀더멘털·글로벌",
+        "dur": 0.0,
+        "cur": 0.0,
+        "dur_prev": 0.0,
+        "cur_prev": 0.0,
+        "dur_tag": "",
+        "cur_tag": "",
+        "note": "",
+        "digest": "",
+        "news_dur": null,
+        "news_cur": null,
+        "house": "",
+        "locked": []
+      },
+      {
+        "label": "펀더멘털·국내",
+        "dur": 0.0,
+        "cur": 0.0,
+        "dur_prev": 0.0,
+        "cur_prev": 0.0,
+        "dur_tag": "",
+        "cur_tag": "",
+        "note": "",
+        "digest": "",
+        "news_dur": null,
+        "news_cur": null,
+        "house": "",
+        "locked": []
+      },
+      {
+        "label": "통화정책·글로벌",
+        "dur": 0.0,
+        "cur": 0.0,
+        "dur_prev": 0.0,
+        "cur_prev": 0.0,
+        "dur_tag": "연준",
+        "cur_tag": "",
+        "note": "*보먼 감독 부의장 12/1 하원 증언: 스트레스 테스트 개정 확정, 감독 기능 재편 착수 (금리 언급 없음)",
+        "digest": "",
+        "news_dur": null,
+        "news_cur": null,
+        "house": "",
+        "locked": []
+      },
+      {
+        "label": "통화정책·국내",
+        "dur": 0.0,
+        "cur": 0.0,
+        "dur_prev": 0.0,
+        "cur_prev": 0.0,
+        "dur_tag": "",
+        "cur_tag": "",
+        "note": "",
+        "digest": "",
+        "news_dur": null,
+        "news_cur": null,
+        "house": "",
+        "locked": []
+      },
+      {
+        "label": "수급·글로벌TP",
+        "dur": 0.0,
+        "cur": 0.0,
+        "dur_prev": 0.0,
+        "cur_prev": 0.0,
+        "dur_tag": "",
+        "cur_tag": "",
+        "note": "",
+        "digest": "",
+        "news_dur": null,
+        "news_cur": null,
+        "house": "",
+        "locked": []
+      },
+      {
+        "label": "수급·국내",
+        "dur": 0.0,
+        "cur": 0.0,
+        "dur_prev": 0.0,
+        "cur_prev": 0.0,
+        "dur_tag": "",
+        "cur_tag": "",
+        "note": "",
+        "digest": "",
+        "news_dur": null,
+        "news_cur": null,
+        "house": "",
+        "locked": []
+      },
+      {
+        "label": "기술적·포지션",
+        "dur": 0.0,
+        "cur": 0.0,
+        "dur_prev": 0.0,
+        "cur_prev": 0.0,
+        "dur_tag": "",
+        "cur_tag": "",
+        "note": "",
+        "digest": "",
+        "news_dur": null,
+        "news_cur": null,
+        "house": "",
+        "locked": []
+      }
+    ],
+    "dur": {
+      "total": 0.0,
+      "verdict": "Neutral"
+    },
+    "cur": {
+      "total": 0.0,
+      "verdict": "Neutral"
+    },
+    "confirmed": false,
+    "edited_n": 0,
+    "flags": {
+      "regime": null,
+      "rho60": null,
+      "transition": "OFF",
+      "event_on": false,
+      "tp_break": "OFF",
+      "core_cpi_lt3": false,
+      "relax": false
+    }
+  },
+  "divergences": [],
+  "memo": [
+    {
+      "label": "미 10년(ACMY10) 주간 변화 (bp)",
+      "value": ""
+    },
+    {
+      "label": "└ 기대경로(RNY10) 몫 (bp)",
+      "value": ""
+    },
+    {
+      "label": "└ 기간 프리미엄(TP10) 몫 (bp, %)",
+      "value": ""
+    },
+    {
+      "label": "2s10s 중 TP 몫: Δ(TP10−TP02) (bp)",
+      "value": ""
+    },
+    {
+      "label": "2s10s 중 기대경로 몫: Δ(RNY10−RNY02) (bp)",
+      "value": ""
+    },
+    {
+      "label": "지난주 판정과 실제 결과 (국고10년 bp, 3s10s bp)",
+      "value": ""
+    },
+    {
+      "label": "3주 이상 같은 점수인 행의 '이번 주 새 정보' 유무",
+      "value": ""
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-07",
+      "factor": "통화정책",
+      "region": "글로벌",
+      "keyword": "보먼 의회 증언",
+      "title": "보먼 연준 감독 부의장 하원 금융서비스위 증언 - 감독·규제 현대화 진행 상황 보고",
+      "content": "미셸 보먼 감독 부의장, 12/1 하원 금융서비스위원회 증언(감독·규제).\n스트레스 테스트 체계 개정 확정, SVB 파산 독립 검토 중간보고서 2건 공개, 감독 기능 재편 착수, CAMELS 등급 체계·자산 기준 개편, 지역은행 지원(신설 은행 승인 기준·제3자 위험관리 지침).\n받은 원문 앞부분에 정책금리 경로 언급 없음 → 금리 영향 중립",
+      "direction": "중립",
+      "intensity": 0.0,
+      "source": "Federal Reserve",
+      "kind": "이벤트"
+    }
+  ]
+}
